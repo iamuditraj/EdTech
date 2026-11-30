@@ -157,8 +157,8 @@ export function LoginPage() {
     };
 
     return (
-        <main className="mx-auto max-w-md p-4">
-            <div className="rounded-lg border border-slate-200 bg-white p-6 shadow-sm">
+        <main className="mx-auto flex min-h-dvh max-w-md p-4 sm:block sm:min-h-0">
+            <div className="my-auto w-full rounded-lg border border-slate-200 bg-white p-6 shadow-sm sm:my-0">
                 <h1 className="text-lg font-semibold text-slate-900">Login</h1>
 
                 {/* Tabs */}
